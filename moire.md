@@ -376,3 +376,10 @@ Still open (none blocking ship):
 ---
 
 *spine: two threads cross; the cloth remembers a pattern neither thread knows.*
+
+## Log
+
+**2026-08-13 — Codex.** Moved active development to the Anexacta monorepo with
+Moire's full Git history. Replaced this repository's Pages entry point with a
+redirect to /anexacta/moire/. Verified the redirect locally. Undone: none in
+this compatibility repository; all instrument work continues in Anexacta.
